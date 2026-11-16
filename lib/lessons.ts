@@ -204,9 +204,9 @@ export const kntt4Tap2Topics: Topic[] = [
       lesson2(68, "Ôn tập phép tính với số tự nhiên", 105, true),
       lesson2(69, "Ôn tập phân số", 107, true),
       lesson2(70, "Ôn tập phép tính với phân số", 110, true),
-      lesson2(71, "Ôn tập hình học và đo lường", 112),
-      lesson2(72, "Ôn tập một số yếu tố thống kê và xác suất", 114),
-      lesson2(73, "Ôn tập chung", 116),
+      lesson2(71, "Ôn tập hình học và đo lường", 112, true),
+      lesson2(72, "Ôn tập một số yếu tố thống kê và xác suất", 114, true),
+      lesson2(73, "Ôn tập chung", 116, true),
     ],
   },
 ];

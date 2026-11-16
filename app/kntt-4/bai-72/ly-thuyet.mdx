@@ -1,0 +1,52 @@
+import { KeyFact } from "@/components/lesson/key-fact";
+import { QuickCheck } from "@/components/exercises/quick-check";
+import { ReviewLink } from "@/components/lesson/review-link";
+import { quickChecks } from "./bai-tap";
+
+Đây là bài ôn tập một số yếu tố thống kê và xác suất. Con nhắc lại các ý quan trọng, mỗi ý thử một câu. Câu nào sai thì bấm vào bài cũ để xem lại.
+
+## Dãy số liệu
+
+<KeyFact equation="Xếp dãy từ bé đến lớn">
+  Đếm từng số trong dãy, kể cả số lặp lại. Khi xếp từ bé đến lớn, số lớn nhất và số nhỏ nhất nằm ở hai đầu. “Thấp hơn” là số đo bé hơn, “cao hơn” là số đo lớn hơn.
+</KeyFact>
+
+<QuickCheck question={quickChecks.day} />
+
+<QuickCheck question={quickChecks.sapXep} />
+
+<ReviewLink slug="bai-49">Xem lại Bài 49. Dãy số liệu thống kê</ReviewLink>
+
+## Số trung bình cộng
+
+<KeyFact equation="Trung bình = tổng : số số hạng">
+  Cộng tất cả các số, rồi chia cho số các số hạng. Có mấy số thì chia cho bấy nhiêu.
+</KeyFact>
+
+<QuickCheck question={quickChecks.trungBinh} />
+
+<ReviewLink slug="bai-46">Xem lại Bài 46. Tìm số trung bình cộng</ReviewLink>
+
+## Biểu đồ cột
+
+<KeyFact equation="Đọc đỉnh cột theo vạch">
+  Đọc tên ở dưới cột và số ở đỉnh cột. Nhìn xem mỗi vạch cách nhau bao nhiêu. Đỉnh cột nằm giữa hai vạch thì cộng thêm vào số ở vạch dưới. “Lớp nào” hỏi tên, “bao nhiêu học sinh” hỏi số.
+</KeyFact>
+
+<QuickCheck question={quickChecks.dinhCot} />
+
+<ReviewLink slug="bai-50">Xem lại Bài 50. Biểu đồ cột</ReviewLink>
+
+## Số lần xuất hiện của sự kiện
+
+<KeyFact equation="Tổng số lần của các sự kiện = số lần thực hiện">
+  Kiểm đếm theo nhóm 5: 4 nét đứng và 1 nét chéo là 5 nét. Cộng số lần của mọi sự kiện thì được số lần thực hiện. So sánh số lần để biết sự kiện nào xuất hiện nhiều lần nhất, ít lần nhất.
+</KeyFact>
+
+<QuickCheck question={quickChecks.kiemDem} />
+
+<QuickCheck question={quickChecks.tongLan} />
+
+<ReviewLink slug="bai-51">Xem lại Bài 51. Số lần xuất hiện của một sự kiện</ReviewLink>
+
+<ReviewLink slug="bai-52">Xem lại Bài 52. Luyện tập chung</ReviewLink>
